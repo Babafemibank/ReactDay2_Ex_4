@@ -1,0 +1,2 @@
+This is the Interface of the User profile card page for react Exercise 4 day 2
+<img width="955" height="379" alt="Image" src="https://github.com/user-attachments/assets/ee9d1dac-95ad-4acd-9c72-773348a67716" />
